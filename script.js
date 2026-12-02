@@ -183,13 +183,13 @@ function drawReceipt() {
   );
 
   drawText(
-    "For",
+    "Rent For ",
     110,
     505,
     "bold 18px Arial"
   );
 
-  drawLine(155, 517, 720, 517);
+  drawLine(200, 517, 720, 517);
 
   drawText(
     getValue("particulars"),
