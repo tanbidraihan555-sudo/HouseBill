@@ -93,7 +93,7 @@ function drawReceipt() {
   ctx.fill();
 
   drawText(
-    "RENT  RECEIPT",
+    "MONEY RECEIPT",
     560,
     76,
     "bold 38px Georgia",
@@ -193,7 +193,7 @@ function drawReceipt() {
 
   drawText(
     getValue("particulars"),
-    200,
+    165,
     498,
     "21px Arial"
   );
